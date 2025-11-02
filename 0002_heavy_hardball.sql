@@ -1,0 +1,1 @@
+ALTER TABLE `dramas` ADD `contentType` enum('serie','filme','ebook') DEFAULT 'serie' NOT NULL;
